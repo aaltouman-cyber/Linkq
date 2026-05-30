@@ -1,22 +1,32 @@
 [README.md](https://github.com/user-attachments/files/28421002/README.md)
 # Linkq
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+Premium digital business card studio — bilingual (EN/AR), 15 visual themes, live QR, PDF & vCard export, and a GSAP scroll journey.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/a3eeed8e-716f-4372-aefe-a504ec357161
+**Prerequisites:** Node.js 18+
 
-## Run Locally
+```bash
+npm install
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open [http://localhost:5173](http://localhost:5173).
 
+## Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- English / Arabic toggle with RTL/LTR, Alexandria & Poppins fonts
+- 15 switchable card themes (Pure Spec, Aurora Holo, landmarks, glass styles, …)
+- Workspace with drag-and-drop accordion fields
+- Live QR code, PDF export (`html-to-image` + `jspdf`), vCard download
+- 7-phase GSAP ScrollTrigger cinematic scroll experience
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+Original AI Studio app: https://ai.studio/apps/a3eeed8e-716f-4372-aefe-a504ec357161
